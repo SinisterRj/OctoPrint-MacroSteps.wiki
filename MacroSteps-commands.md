@@ -93,31 +93,31 @@ $MS status=[run|done|fail|skip] macroid=[number] step=[number]
 
 1. Create a "Print Start" macro with 4 steps:
 ```
-$MS create macroid=1 label="Print Start"
-$MS addstep macroid=1 step=1 label="Heat Soak"
-$MS addstep macroid=1 step=2 label="Homing"
-$MS addstep macroid=1 step=3 label="Bed Level"
-$MS addstep macroid=1 step=4 label="Wipe Nozzle"
+M118 $MS create macroid=1 label="Print Start"
+M118 $MS addstep macroid=1 step=1 label="Heat Soak"
+M118 $MS addstep macroid=1 step=2 label="Homing"
+M118 $MS addstep macroid=1 step=3 label="Bed Level"
+M118 $MS addstep macroid=1 step=4 label="Wipe Nozzle"
 ```
 
 2. Run the "Heat soak" step:
 ```
-$MS nextstep macroid=1
+M118 $MS nextstep macroid=1
 ```
 
 3. Run the "Homing" step:
 ```
-$MS nextstep macroid=1
+M118 $MS nextstep macroid=1
 ```
 
 4. Skip the "Bed Level" step and send a message to Octoprint UI:
 ```
-$MS SKIP macroid=1
-$MS msg="Skipping Bed Leveling..." macroid=1 step=3 type=warning
+M118 $MS SKIP macroid=1
+M118 $MS msg="Skipping Bed Leveling..." macroid=1 step=3 type=warning
 ```
 
 5. Finish the macro:
 ```
-$MS nextstep macroid=1
+M118 $MS nextstep macroid=1
 ```
 
