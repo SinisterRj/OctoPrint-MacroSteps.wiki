@@ -1,6 +1,6 @@
 The MacroSteps plugin uses the ability of some firmware to send commands to the host to update information about the running macros. These commands can be included in your "start G-code" on your slicer, or programed in your macros.
 
-**P.S.**: some users are experiencing limitations on the number of characters in Marlin FW. If you have an error similar to this [max lenght issue](https://github.com/SinisterRj/OctoPrint-MacroSteps/issues/2) try to send some M118 commands on Octoprint Terminal to determine the biggest char length your printer accepts.
+**P.S.**: some users are experiencing limitations on the number of characters in Marlin FW. If you have an error similar to this [max lenght issue](https://github.com/SinisterRj/OctoPrint-MacroSteps/issues/2) try to send some M118 commands on Octoprint's Terminal to determine the biggest char length your printer accepts.
 
 All commands must be preceded by "$MS" must have this syntax:
 
